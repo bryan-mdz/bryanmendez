@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI-Assisted BI: un laboratorio de desarrollo de Power BI con ChatGPT Work, MCP, Node.js, Python, TMDL y PBIR. Del modelo semántico a un reporte ejecutivo interactivo.">
+  <meta name="theme-color" content="#061427">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI-Assisted BI | La IA también construye inteligencia de negocio">
+  <meta property="og:description" content="Tres iteraciones de un reporte ejecutivo de Power BI asistidas por IA, a partir de un modelo semántico con datos ficticios.">
+  <meta property="og:image" content="https://bryan-mdz.github.io/assets/images/ai-bi-work-focus.webp">
+  <title>AI-Assisted BI | Bryan Méndez</title>
+  <!-- Mantenemos las hojas de estilo existentes del portafolio. -->
+  <link rel="stylesheet" href="./project-report.css">
+  <link rel="stylesheet" href="./ai-assisted-bi.css">
+  <!-- ANALÍTICA: si ya instalaste GA4 en tus otras páginas, copia aquí el mismo código de <head>. -->
+      <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WQHR3WKV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+</head>
+<body class="ai-bi-page">
+  <nav class="navbar" aria-label="Navegación principal">
+    <div class="navbar-inner">
+      <a class="logo" href="../index.html" aria-label="Inicio">BM.</a>
+      <div class="nav-links">
+        <a href="../index.html#proyectos">Proyectos</a>
+        <a href="../index.html#sobre-mi">Sobre mí</a>
+        <a class="back-button" href="../index.html">← Portafolio</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero ai-hero">
+      <div class="ai-wrap">
+        <div class="ai-breadcrumb">LABORATORIO DE BI <span>/</span> DESARROLLO CON IA <span>/</span> DICIEMBRE 2026</div>
+        <div class="ai-hero-grid">
+          <div class="ai-hero-copy">
+            <span class="ai-kicker"><span class="ai-pulse"></span> EXPERIMENTO DOCUMENTADO · POWER BI + IA</span>
+            <h1>La IA no solo consulta datos. <span>También ayuda a construir BI.</span></h1>
+            <p>Exploré cómo <strong>ChatGPT Work</strong>, herramientas de Power BI y un entorno basado en <strong>MCP + Node.js</strong> pueden participar en el desarrollo de inteligencia empresarial: desde un modelo semántico hasta un reporte ejecutivo interactivo.</p>
+            <div class="ai-hero-buttons">
+              <a class="ai-button ai-button-primary" href="#resultado">Explorar el resultado <span aria-hidden="true">↗</span></a>
+              <a class="ai-button ai-button-outline" href="#proceso">Conocer el proceso <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="ai-tags" aria-label="Tecnologías del proyecto"><span>ChatGPT Work</span><span>Power BI</span><span>MCP</span><span>Node.js</span><span>Python</span><span>TMDL / PBIR</span></div>
+          </div>
+          <figure class="ai-photo-frame">
+            <a href="../assets/images/ai-bi-work-desktop.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar fotografía del laboratorio con ChatGPT Work controlando Power BI Desktop">
+              <img src="../assets/images/ai-bi-work-focus.webp" alt="Fotografía real del laboratorio: Power BI Desktop abierto mientras aparece el aviso de que ChatGPT está usando la computadora" fetchpriority="high">
+            </a>
+            <figcaption><span class="ai-photo-mark">●</span> EN EL LABORATORIO <strong>Work interactuando con Power BI Desktop</strong></figcaption>
+          </figure>
+        </div>
+        <div class="ai-stats" aria-label="Tamaño del modelo de demostración">
+          <div><strong>15</strong><span>Tablas</span></div>
+          <div><strong>69</strong><span>Medidas DAX</span></div>
+          <div><strong>19</strong><span>Relaciones</span></div>
+          <div><strong>4</strong><span>Páginas del reporte</span></div>
+          <p>Modelo con 6.581 registros sintéticos y definiciones de negocio verificables.</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="ai-section ai-origin" id="historia" aria-labelledby="historia-titulo">
+      <div class="ai-wrap ai-origin-grid">
+        <div>
+          <p class="ai-eyebrow">01 / EL HALLAZGO</p>
+          <h2 id="historia-titulo">Empezamos investigando cómo preguntar a los datos. Terminamos explorando cómo construir BI con IA.</h2>
+        </div>
+        <div class="ai-reading">
+          <p>El laboratorio nació como preparación para probar un <strong>Microsoft Fabric Data Agent</strong>. Necesitaba un modelo confiable y un reporte de referencia para contrastar futuras respuestas en lenguaje natural.</p>
+          <p>Con Python generé datos ficticios de una distribuidora y escenarios de ventas, presupuesto, inventario, pedidos, clientes y gastos. Al preparar Power BI surgió una segunda pregunta: <strong>¿hasta dónde puede llegar la IA como colaboradora del desarrollador?</strong></p>
+          <p class="ai-note-inline">El agente de Fabric y sus respuestas quedan fuera del alcance de este resultado; aquí documentamos el desarrollo asistido del BI.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-section ai-process" id="proceso" aria-labelledby="proceso-titulo">
+      <div class="ai-wrap">
+        <div class="ai-heading-row">
+          <div><p class="ai-eyebrow">02 / CÓMO SE HIZO</p><h2 id="proceso-titulo">El proceso en cuatro capas.</h2></div>
+          <p>No fue un único prompt: combinamos generación de datos, definiciones de modelo, desarrollo asistido y validaciones en Desktop.</p>
+        </div>
+        <div class="ai-process-grid">
+          <article><span>01</span><h3>Datos y escenarios</h3><p>Python y reglas reproducibles para simular un negocio con problemas de gestión que valga la pena analizar.</p><small>PYTHON · DATOS SINTÉTICOS</small></article>
+          <article><span>02</span><h3>Modelo semántico</h3><p>TMDL, relaciones y medidas DAX. Corregir la estructura y validar los indicadores fue parte del trabajo.</p><small>TMDL · DAX · POWER QUERY</small></article>
+          <article><span>03</span><h3>Desarrollo asistido</h3><p>Work coordinó iteraciones sobre el proyecto. PBIP/PBIR y el entorno MCP con Node.js facilitaron el trabajo con herramientas y archivos.</p><small>WORK · MCP · NODE.JS · PBIR</small></article>
+          <article><span>04</span><h3>Revisión del resultado</h3><p>Power BI Desktop permitió abrir, inspeccionar y contrastar el reporte con las definiciones del modelo.</p><small>POWER BI DESKTOP · VALIDACIÓN</small></article>
+        </div>
+        <p class="ai-precision">La documentación del experimento acredita el desarrollo asistido y la edición de proyectos PBIP/PBIR; no atribuye cada modificación visual a una llamada concreta del servidor MCP.</p>
+      </div>
+    </section>
+
+    <section class="ai-section ai-evolution" id="evolucion" aria-labelledby="evolucion-titulo">
+      <div class="ai-wrap">
+        <div class="ai-heading-row">
+          <div><p class="ai-eyebrow">03 / EVOLUCIÓN DEL DISEÑO</p><h2 id="evolucion-titulo">Tres iteraciones. Un mismo modelo.</h2></div>
+          <p>La evolución se concentró en la presentación y la experiencia de uso, sin rediseñar la base analítica entre versiones.</p>
+        </div>
+        <div class="ai-versions">
+          <article class="ai-version">
+            <a href="../assets/images/ai-bi-version-1.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/images/ai-bi-version-1.webp" alt="Primera versión: reporte ejecutivo con indicadores, gráficos y tablas"></a>
+            <div><span>V1 / REPORTE EJECUTIVO</span><h3>Una base funcional</h3><p>Cuatro páginas, 16 tarjetas KPI y un diseño corporativo minimalista.</p></div>
+          </article>
+          <article class="ai-version">
+            <a href="../assets/images/ai-bi-version-2.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/images/ai-bi-version-2.webp" alt="Segunda versión: filtros y segmentadores de página incorporados al reporte"></a>
+            <div><span>V2 / INTERACTIVIDAD</span><h3>Más exploración</h3><p>23 segmentadores, restablecimiento de filtros e interacciones ajustadas.</p></div>
+          </article>
+          <article class="ai-version ai-version-featured">
+            <a href="../assets/images/ai-bi-resultados.webp" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/images/ai-bi-resultados.webp" alt="Versión Executive Experience: navegación lateral y botón de filtros desplegables"></a>
+            <div><span>V3 / EXECUTIVE EXPERIENCE</span><h3>Una experiencia más fluida</h3><p>Navegación lateral, panel de filtros y mejor aprovechamiento del espacio.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-section ai-results" id="resultado" aria-labelledby="resultado-titulo">
+      <div class="ai-wrap">
+        <div class="ai-heading-row">
+          <div><p class="ai-eyebrow">04 / RESULTADO</p><h2 id="resultado-titulo">Cuatro perspectivas del negocio.</h2></div>
+          <p>Un único reporte integra resultados, proyecciones, inventario y señales de riesgo comercial.</p>
+        </div>
+        <div class="ai-gallery" id="galeria">
+          <div class="ai-gallery-display">
+            <a id="ai-image-link" href="../assets/images/ai-bi-resultados.webp" target="_blank" rel="noopener noreferrer" aria-label="Abrir captura de reporte en tamaño completo">
+              <img id="ai-gallery-image" src="../assets/images/ai-bi-resultados.webp" alt="Resultados y presupuesto: ventas, cumplimiento y desviaciones por producto" loading="lazy">
+            </a>
+          </div>
+          <div class="ai-gallery-bottom">
+            <div class="ai-gallery-caption"><span id="ai-gallery-counter">01 / 04</span><h3 id="ai-gallery-title">Resultados y presupuesto</h3><p id="ai-gallery-description">Ventas, metas, márgenes y comparación interanual.</p></div>
+            <div class="ai-gallery-controls" role="group" aria-label="Cambiar página del reporte">
+              <button type="button" class="is-active" data-page="0" aria-pressed="true" aria-label="Ver resultados y presupuesto">01</button>
+              <button type="button" data-page="1" aria-pressed="false" aria-label="Ver pronósticos y gastos">02</button>
+              <button type="button" data-page="2" aria-pressed="false" aria-label="Ver inventario y pedidos">03</button>
+              <button type="button" data-page="3" aria-pressed="false" aria-label="Ver clientes y alertas">04</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ai-access" id="powerbi" aria-labelledby="access-title">
+          <div class="ai-access-intro">
+            <div><p class="ai-eyebrow">REPORTE INTERACTIVO</p><h3 id="access-title">¿Quieres explorarlo en Power BI?</h3><p>El enlace compartido es una <strong>inserción segura</strong>: Microsoft puede solicitar inicio de sesión y permisos. Las capturas anteriores son visibles para todos.</p></div>
+            <div class="ai-access-actions">
+              <button type="button" class="ai-button ai-button-primary" id="ai-load-report" aria-expanded="false" aria-controls="ai-secure-report">Cargar reporte con acceso ↓</button>
+              <a class="ai-button ai-button-secondary" href="https://app.powerbi.com/reportEmbed?reportId=49cf7701-34e4-41f5-9ca5-bb442b8bd7a5&amp;autoAuth=true&amp;ctid=76649faf-bef7-43c1-9752-ec2be7bd58f2" target="_blank" rel="noopener noreferrer">Abrir en Power BI ↗</a>
+            </div>
+          </div>
+          <div class="ai-secure-report" id="ai-secure-report" hidden>
+            <p class="ai-iframe-label">Vista interactiva · puede requerir una cuenta de Microsoft con acceso al reporte</p>
+            <div class="ai-iframe-container" id="ai-iframe-container"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-takeaway" aria-labelledby="cierre-titulo">
+      <div class="ai-wrap ai-takeaway-grid">
+        <div><p class="ai-eyebrow">05 / APRENDIZAJE</p><h2 id="cierre-titulo">La IA acelera posibilidades. El criterio profesional sigue siendo indispensable.</h2></div>
+        <div><p>Las herramientas ayudaron a construir y refinar el reporte, pero fue necesario definir indicadores, corregir errores de TMDL, revisar archivos del proyecto y comprobar resultados.</p><p>Este laboratorio no mide ahorros de tiempo ni demuestra autonomía completa. Sí muestra una nueva forma de colaborar con IA en el desarrollo de Business Intelligence.</p><small>Proyecto experimental · datos y situaciones íntegramente ficticios · diciembre de 2026</small></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>Bryan Méndez</strong><p>Business Intelligence · Data Analytics</p></div>
+    <div class="footer-links"><a href="../index.html">Inicio</a><a href="../index.html#proyectos">Más proyectos</a></div>
+    <p class="copyright">Portfolio © 2026</p>
+  </footer>
+
+  <script>
+    (() => {
+      const galleryData = [
+        {src:'../assets/images/ai-bi-resultados.webp', title:'Resultados y presupuesto', desc:'Ventas, metas, márgenes y comparación interanual.', alt:'Resultados y presupuesto: ventas, cumplimiento y desviaciones por producto'},
+        {src:'../assets/images/ai-bi-pronosticos.webp', title:'Pronósticos y gastos', desc:'Estimaciones de ventas y gastos, y variaciones de costos.', alt:'Pronósticos y gastos: ventas previstas, gastos proyectados y cambios por categoría'},
+        {src:'../assets/images/ai-bi-inventario.webp', title:'Inventario y pedidos', desc:'Cobertura, posibles déficits, compras y backorder.', alt:'Inventario y pedidos: riesgo de déficit, órdenes de compra y pedidos sin cubrir'},
+        {src:'../assets/images/ai-bi-clientes.webp', title:'Clientes y alertas', desc:'Señales de deterioro comercial y gastos atípicos.', alt:'Clientes y alertas: clientes en riesgo y anomalías en gastos'}
+      ];
+      const image = document.getElementById('ai-gallery-image');
+      const link = document.getElementById('ai-image-link');
+      const counter = document.getElementById('ai-gallery-counter');
+      const title = document.getElementById('ai-gallery-title');
+      const description = document.getElementById('ai-gallery-description');
+      const buttons = document.querySelectorAll('[data-page]');
+      buttons.forEach(btn => btn.addEventListener('click', () => {
+        const index = Number(btn.dataset.page); const data = galleryData[index];
+        if (!data) return;
+        image.src = data.src; image.alt = data.alt; link.href = data.src;
+        counter.textContent = String(index + 1).padStart(2,'0') + ' / 04';
+        title.textContent = data.title; description.textContent = data.desc;
+        buttons.forEach(b => { const selected = b === btn; b.classList.toggle('is-active',selected); b.setAttribute('aria-pressed',String(selected)); });
+      }));
+      const load = document.getElementById('ai-load-report');
+      const container = document.getElementById('ai-iframe-container');
+      const panel = document.getElementById('ai-secure-report');
+      const secureUrl = 'https://app.powerbi.com/reportEmbed?reportId=49cf7701-34e4-41f5-9ca5-bb442b8bd7a5&autoAuth=true&ctid=76649faf-bef7-43c1-9752-ec2be7bd58f2';
+      load.addEventListener('click', () => {
+        const showing = !panel.hidden;
+        if (showing) {
+          panel.hidden = true; load.setAttribute('aria-expanded','false'); load.textContent = 'Cargar reporte con acceso ↓';
+          return;
+        }
+        if (!container.querySelector('iframe')) {
+          const iframe = document.createElement('iframe');
+          iframe.src = secureUrl; iframe.title = 'Inteligencia Empresarial V3 - Executive Experience';
+          iframe.loading = 'lazy'; iframe.allowFullscreen = true;
+          iframe.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+          container.appendChild(iframe);
+        }
+        panel.hidden = false; load.setAttribute('aria-expanded','true'); load.textContent = 'Ocultar reporte ↑';
+        panel.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    })();
+  </script>
+  <!-- ANALÍTICA: si ya instalaste Cloudflare Web Analytics en tus otras páginas, copia aquí su script antes de </body>. -->
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "849730e92e224ac997e8874861eb69d8"}'></script><!-- End Cloudflare Web Analytics -->
+
+
+</body>
+</html>
