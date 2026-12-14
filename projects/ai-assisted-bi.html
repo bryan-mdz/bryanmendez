@@ -144,14 +144,14 @@
 
         <div class="ai-access" id="powerbi" aria-labelledby="access-title">
           <div class="ai-access-intro">
-            <div><p class="ai-eyebrow">REPORTE INTERACTIVO</p><h3 id="access-title">¿Quieres explorarlo en Power BI?</h3><p>El enlace compartido es una <strong>inserción segura</strong>: Microsoft puede solicitar inicio de sesión y permisos. Las capturas anteriores son visibles para todos.</p></div>
+            <div><p class="ai-eyebrow">REPORTE INTERACTIVO</p><h3 id="access-title">¿Quieres explorarlo en Power BI?</h3><p>Este reporte se ha publicado para consulta pública con datos ficticios. Puedes explorarlo aquí o abrirlo directamente en Power BI.</p></div>
             <div class="ai-access-actions">
-              <button type="button" class="ai-button ai-button-primary" id="ai-load-report" aria-expanded="false" aria-controls="ai-secure-report">Cargar reporte con acceso ↓</button>
-              <a class="ai-button ai-button-secondary" href="https://app.powerbi.com/reportEmbed?reportId=49cf7701-34e4-41f5-9ca5-bb442b8bd7a5&amp;autoAuth=true&amp;ctid=76649faf-bef7-43c1-9752-ec2be7bd58f2" target="_blank" rel="noopener noreferrer">Abrir en Power BI ↗</a>
+              <button type="button" class="ai-button ai-button-primary" id="ai-load-report" aria-expanded="false" aria-controls="ai-secure-report">Explorar reporte interactivo ↓</button>
+              <a class="ai-button ai-button-secondary" href="https://app.powerbi.com/view?r=eyJrIjoiOTRiYTdhODQtNzYwNS00ODU1LThlODItNDZlM2Q3NWUyN2JlIiwidCI6Ijc2NjQ5ZmFmLWJlZjctNDNjMS05NzUyLWVjMmJlN2JkNThmMiIsImMiOjZ9" target="_blank" rel="noopener noreferrer">Abrir reporte completo ↗</a>
             </div>
           </div>
           <div class="ai-secure-report" id="ai-secure-report" hidden>
-            <p class="ai-iframe-label">Vista interactiva · puede requerir una cuenta de Microsoft con acceso al reporte</p>
+            <p class="ai-iframe-label">Vista interactiva pública · no requiere inicio de sesión</p>
             <div class="ai-iframe-container" id="ai-iframe-container"></div>
           </div>
         </div>
@@ -197,16 +197,16 @@
       const load = document.getElementById('ai-load-report');
       const container = document.getElementById('ai-iframe-container');
       const panel = document.getElementById('ai-secure-report');
-      const secureUrl = 'https://app.powerbi.com/reportEmbed?reportId=49cf7701-34e4-41f5-9ca5-bb442b8bd7a5&autoAuth=true&ctid=76649faf-bef7-43c1-9752-ec2be7bd58f2';
+      const publicUrl = 'https://app.powerbi.com/view?r=eyJrIjoiOTRiYTdhODQtNzYwNS00ODU1LThlODItNDZlM2Q3NWUyN2JlIiwidCI6Ijc2NjQ5ZmFmLWJlZjctNDNjMS05NzUyLWVjMmJlN2JkNThmMiIsImMiOjZ9';
       load.addEventListener('click', () => {
         const showing = !panel.hidden;
         if (showing) {
-          panel.hidden = true; load.setAttribute('aria-expanded','false'); load.textContent = 'Cargar reporte con acceso ↓';
+          panel.hidden = true; load.setAttribute('aria-expanded','false'); load.textContent = 'Explorar reporte interactivo ↓';
           return;
         }
         if (!container.querySelector('iframe')) {
           const iframe = document.createElement('iframe');
-          iframe.src = secureUrl; iframe.title = 'Inteligencia Empresarial V3 - Executive Experience';
+          iframe.src = publicUrl; iframe.title = 'Inteligencia Empresarial V3 - Executive Experience';
           iframe.loading = 'lazy'; iframe.allowFullscreen = true;
           iframe.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
           container.appendChild(iframe);
